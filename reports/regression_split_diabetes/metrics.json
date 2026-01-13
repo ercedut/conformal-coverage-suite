@@ -1,0 +1,47 @@
+{
+  "coverage": 0.8426966292134831,
+  "avg_width": 180.57022793088043,
+  "median_width": 180.5702279308804,
+  "alpha": 0.1,
+  "target_coverage": 0.9,
+  "method": "split",
+  "dataset": "diabetes",
+  "shift": "label",
+  "stratified": [
+    {
+      "stratum": "y_quantile_1",
+      "y_range": "[-13.54, 74.03)",
+      "coverage": 0.5555555555555556,
+      "avg_width": 180.57022793088038,
+      "count": 18
+    },
+    {
+      "stratum": "y_quantile_2",
+      "y_range": "[74.03, 115.41)",
+      "coverage": 1.0,
+      "avg_width": 180.5702279308804,
+      "count": 18
+    },
+    {
+      "stratum": "y_quantile_3",
+      "y_range": "[115.41, 151.03)",
+      "coverage": 1.0,
+      "avg_width": 180.5702279308804,
+      "count": 17
+    },
+    {
+      "stratum": "y_quantile_4",
+      "y_range": "[151.03, 211.69)",
+      "coverage": 1.0,
+      "avg_width": 180.57022793088038,
+      "count": 18
+    },
+    {
+      "stratum": "y_quantile_5",
+      "y_range": "[211.69, 367.37)",
+      "coverage": 0.6666666666666666,
+      "avg_width": 180.57022793088038,
+      "count": 18
+    }
+  ]
+}

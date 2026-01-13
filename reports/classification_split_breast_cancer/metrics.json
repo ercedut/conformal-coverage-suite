@@ -1,0 +1,27 @@
+{
+  "coverage": 0.9473684210526315,
+  "avg_set_size": 1.0,
+  "median_set_size": 1.0,
+  "size_distribution": {
+    "1": 114
+  },
+  "alpha": 0.05,
+  "target_coverage": 0.95,
+  "method": "split",
+  "dataset": "breast_cancer",
+  "shift": null,
+  "stratified": [
+    {
+      "stratum": "class_0",
+      "coverage": 0.9285714285714286,
+      "avg_set_size": 1.0,
+      "count": 42
+    },
+    {
+      "stratum": "class_1",
+      "coverage": 0.9583333333333334,
+      "avg_set_size": 1.0,
+      "count": 72
+    }
+  ]
+}
